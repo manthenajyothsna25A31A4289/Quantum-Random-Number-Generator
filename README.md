@@ -20,4 +20,4 @@ true randomness which is useful in cryptography and security systems.
 ## Output
 The program generates a random bit (0 or 1) each time the circuit runs.
 
-## M. JYOTHSNA
+## M.JYOTHSNA
